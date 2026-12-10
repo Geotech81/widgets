@@ -21,12 +21,20 @@
         caption: 'Étude pour assainissement autonome - St SULPICE (81) - Fouille à la mini pelle',
         category: 'sondages'
       },
-            {
-        src: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/etude-assainissement-autonome-st-sulpice-81-HnkBsnmVlRKVIHVI.webp',
-        fullSrc: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/etude-assainissement-autonome-st-sulpice-81-HnkBsnmVlRKVIHVI.webp',
-        alt: 'Étude d\'assainissement autonome ∣ Test de sol ∣ Saint-Sulpice-la-Pointe (81)',
-        title: 'Étude d\'assainissement autonome ∣ Test de sol ∣ Saint-Sulpice-la-Pointe (81)',
-        caption: 'Étude d\'assainissement autonome ∣ Test de sol ∣ Saint-Sulpice-la-Pointe (81)',
+      {
+        src: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/etude-sols-g5-expertise-sinistre-argiles-secheresse-tarn-oS74cOf84tMqnpIk.webp',
+        fullSrc: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/etude-sols-g5-expertise-sinistre-argiles-secheresse-tarn-oS74cOf84tMqnpIk.webp',
+        alt: 'Étude des sols ∣ Expertise G5 sinistre argiles sécheresse ∣ Tarn',
+        title: 'Étude des sols ∣ Expertise G5 sinistre argiles sécheresse ∣ Tarn',
+        caption: 'Étude des sols ∣ Expertise G5 sinistre argiles sécheresse ∣ Tarn',
+        category: 'sondages'
+      },
+      {
+        src: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/expertises-sondage-pressiometrique-etude-sols-g5-expertise-sinistre-argiles-secheresse-albi-tarn-J2UPTILVfNy1127T.webp',
+        fullSrc: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/expertises-sondage-pressiometrique-etude-sols-g5-expertise-sinistre-argiles-secheresse-albi-tarn-J2UPTILVfNy1127T.webp',
+        alt: 'Étude des sols ∣ Sondage pressiométrique expertise G5 sinistre argiles sécheresse ∣ Albi (Tarn)',
+        title: 'Étude des sols ∣ Sondage pressiométrique expertise G5 sinistre argiles sécheresse ∣ Albi (Tarn)',
+        caption: 'Étude des sols ∣ Sondage pressiométrique expertise G5 sinistre argiles sécheresse ∣ Albi (Tarn)',
         category: 'sondages'
       },
       {
@@ -181,6 +189,14 @@
         caption: 'PALLEVILLE (31) - assainissement autonome',
         category: 'assainissement'
       },
+            {
+        src: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/sondage-minipelle-assainissement-lavaur-tarn-z4XWazkFt92J8sjf.webp',
+        fullSrc: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/sondage-minipelle-assainissement-lavaur-tarn-z4XWazkFt92J8sjf.webp',
+        alt: 'Étude de sols assainissement ∣ Sondage à la mini-pelle ∣ Lavaur (Tarn)',
+        title: 'Étude de sols assainissement ∣ Sondage à la mini-pelle ∣ Lavaur (Tarn)',
+        caption: 'LAVAUR (81) - sondage à la mini-pelle pour assainissement autonome',
+        category: 'assainissement'
+      },
       {
         src: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/etude-sol_assainissement-non-collectif-AQEZ5G0lyLfp9XDV.webp',
         fullSrc: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/etude-sol_assainissement-non-collectif-AQEZ5G0lyLfp9XDV.webp',
@@ -251,6 +267,14 @@
         alt: 'Expertise mission G5 à St Paul Cap de Joux',
         title: 'Expertise mission G5 à St Paul Cap de Joux',
         caption: 'Expertise mission G5 à St Paul Cap de Joux',
+        category: 'expertises'
+      },
+            {
+        src: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/expertises-piscine-balma-31-4dlHchnVGP1NcJ6x.webp',
+        fullSrc: 'https://assets.zyrosite.com/AR03lgPkMzsDyQxv/expertises-piscine-balma-31-4dlHchnVGP1NcJ6x.webp',
+        alt: 'Expertise piscine à Balma (31)',
+        title: 'Expertise piscine à Balma (31)',
+        caption: 'Expertise piscine à Balma (31)',
         category: 'expertises'
       },
       {
